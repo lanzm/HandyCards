@@ -9,10 +9,28 @@ declare const wx: any;
  */
 export function useWordAudio() {
     const playFlag = ref(false);
-    let activeAudioContext: UniApp.InnerAudioContext | any = null;
+    let activeAudioContext: UniApp.InnerAudioContext | null = null;
     let activeTempFilePath: string | null = null;
     let activeRequestTask: UniApp.RequestTask | null = null;
     let speechRequestVersion = 0;
+    let audioSlot = 0;
+
+    // 启动时静默清理历史遗留的 temp_speech_ 临时文件
+    try {
+        if (typeof wx !== 'undefined' && wx.getFileSystemManager && wx.env && wx.env.USER_DATA_PATH) {
+            const fs = wx.getFileSystemManager();
+            const files = fs.readdirSync(wx.env.USER_DATA_PATH);
+            if (Array.isArray(files)) {
+                files.forEach((f: string) => {
+                    if (f.startsWith('temp_speech_')) {
+                        fs.unlink({ filePath: `${wx.env.USER_DATA_PATH}/${f}`, fail: () => {} });
+                    }
+                });
+            }
+        }
+    } catch {
+        // ignore
+    }
 
     const cleanupActiveTempFile = () => {
         if (activeTempFilePath && typeof wx !== 'undefined' && wx.getFileSystemManager) {
@@ -75,7 +93,8 @@ export function useWordAudio() {
         if (typeof wx !== 'undefined' && wx.getFileSystemManager && wx.env && wx.env.USER_DATA_PATH) {
             const fs = wx.getFileSystemManager();
             cleanupActiveTempFile();
-            const tempFilePath = `${wx.env.USER_DATA_PATH}/temp_speech_${Date.now()}.mp3`;
+            const tempFilePath = `${wx.env.USER_DATA_PATH}/ej_speech_slot_${audioSlot}.mp3`;
+            audioSlot = (audioSlot + 1) % 2;
             activeTempFilePath = tempFilePath;
 
             fs.writeFile({
@@ -96,7 +115,6 @@ export function useWordAudio() {
                     audioContext.src = tempFilePath;
                     audioContext.onPlay(() => {
                         playFlag.value = true;
-                        console.log(logMsg);
                     });
                     const cleanup = () => {
                         fs.unlink({
@@ -137,7 +155,6 @@ export function useWordAudio() {
             audioContext.src = 'data:audio/mpeg;base64,' + base64String;
             audioContext.onPlay(() => {
                 playFlag.value = true;
-                console.log(logMsg);
             });
             const cleanup = () => {
                 if (activeAudioContext === audioContext) {

@@ -205,7 +205,7 @@ export function useWordDeck(options: UseWordDeckOptions) {
 
         if (data && data.length > 0) {
             wordList.value = data;
-            wordShuffler = createWordShuffler(bookVal || 'default', data);
+            wordShuffler = createWordShuffler(bookVal ?? 'default', data);
             randomWord();
             updatePreloadedNextWord();
             syncBgCard();
@@ -230,7 +230,7 @@ export function useWordDeck(options: UseWordDeckOptions) {
 
     const changeWordBook = async (item: WordBookMeta) => {
         if (item.value !== 'CET4luan_1') {
-            commonUtil.loading(i18n.value.loadingText || '加载中...');
+            commonUtil.loading(i18n.value.loadingText ?? '加载中...');
             const ok = await ensureWordbookSubpackage(item.value, 8000);
             uni.hideLoading();
             if (!ok) {

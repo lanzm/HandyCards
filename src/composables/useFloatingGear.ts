@@ -17,19 +17,13 @@ export function useFloatingGear(showDrawer: Ref<boolean>) {
     const GEAR_WIDTH = 50;
     const VISIBLE_GAP = 16; // 弹出时距离屏幕边缘的间隙
 
-    let cachedScreenWidth = 0;
-    let cachedScreenHeight = 0;
-    let cachedStatusBarHeight = 44;
-
     const getScreenDimensions = () => {
-        if (cachedScreenWidth > 0) {
-            return { screenWidth: cachedScreenWidth, screenHeight: cachedScreenHeight, statusBarHeight: cachedStatusBarHeight };
-        }
         const win = commonUtil.getWindowDimensions();
-        cachedScreenWidth = win.windowWidth;
-        cachedScreenHeight = win.windowHeight;
-        cachedStatusBarHeight = win.statusBarHeight;
-        return { screenWidth: cachedScreenWidth, screenHeight: cachedScreenHeight, statusBarHeight: cachedStatusBarHeight };
+        return {
+            screenWidth: win.windowWidth,
+            screenHeight: win.windowHeight,
+            statusBarHeight: win.statusBarHeight
+        };
     };
 
     /**
@@ -95,7 +89,7 @@ export function useFloatingGear(showDrawer: Ref<boolean>) {
         }
     };
 
-    const onGearChange = (e: any) => {
+    const onGearChange = (e: { detail?: { x: number; y: number; source?: string } }) => {
         if (e.detail?.source === 'touch') {
             lastDragX.value = e.detail.x;
             lastDragY.value = e.detail.y;

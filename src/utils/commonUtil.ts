@@ -41,13 +41,9 @@ const commonUtil = {
             mask: mask,
         });
     },
-    getCurrWordBook() {
+    getCurrWordBook(): WordBookMeta {
         const _wordBook = uni.getStorageSync('wordBook');
-        if (_wordBook) {
-            return wordBookList.find((e) => e.value === _wordBook) ?? wordBookList[0];
-        } else {
-            return wordBookList[0];
-        }
+        return wordBookList.find((e) => e.value === _wordBook) ?? wordBookList[0];
     },
     /**
      * 高性能安全获取窗口尺寸（优先使用无阻塞的 getWindowInfo，平滑降级至 getSystemInfoSync）
@@ -58,17 +54,17 @@ const commonUtil = {
                 const win = (uni as any).getWindowInfo();
                 if (win && win.windowWidth) {
                     return {
-                        windowWidth: win.windowWidth || 375,
-                        windowHeight: win.windowHeight || 800,
-                        statusBarHeight: win.statusBarHeight || 44
+                        windowWidth: win.windowWidth ?? 375,
+                        windowHeight: win.windowHeight ?? 800,
+                        statusBarHeight: win.statusBarHeight ?? 44
                     };
                 }
             }
             const sys = uni.getSystemInfoSync();
             return {
-                windowWidth: sys?.windowWidth || 375,
-                windowHeight: sys?.windowHeight || 800,
-                statusBarHeight: sys?.statusBarHeight || 44
+                windowWidth: sys?.windowWidth ?? 375,
+                windowHeight: sys?.windowHeight ?? 800,
+                statusBarHeight: sys?.statusBarHeight ?? 44
             };
         } catch {
             return {

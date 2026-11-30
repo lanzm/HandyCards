@@ -103,7 +103,7 @@ const parsedRoot = computed(() => {
 const parsedFamily = computed(() => {
     const list = props.word?.r?.f;
     if (!list || list.length === 0) return [];
-    return list.map(item => parseCognateItem(item) || { term: cleanStr(item), meaning: '' });
+    return list.map(item => parseCognateItem(item) ?? { term: cleanStr(item), meaning: '' });
 });
 
 const uniquePosList = computed(() => getUniquePos(props.word?.t));
@@ -194,7 +194,7 @@ const seqBadgeStyle = computed(() => {
 
 // 长单词自适应阶梯字号：防止长词被右侧编号挤压或丑陋折行
 const wordFontSizeClass = computed(() => {
-    const len = props.word?.w?.trim()?.length || 0;
+    const len = props.word?.w?.trim()?.length ?? 0;
     if (len >= 17) return 'word-size-xs';   // 22px (极长词)
     if (len >= 14) return 'word-size-sm';   // 26px (如 implementation 14 字母)
     if (len >= 11) return 'word-size-md';   // 30px (如 conservation 12 字母)
