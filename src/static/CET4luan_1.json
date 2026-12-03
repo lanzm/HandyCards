@@ -196,12 +196,7 @@
         "New ways to treat arthritis may provide an alternative to painkillers.",
         "治疗关节炎的新方法可能会提供一种止痛药的替代品。"
       ]
-    ],
-    "r": {
-      "f": [
-        "alternatives (备选方案)"
-      ]
-    }
+    ]
   },
   {
     "w": "generous",
@@ -466,12 +461,7 @@
       ]
     ],
     "r": {
-      "r": "auto- (自己，自动)",
-      "f": [
-        "autobiography (自传)",
-        "autonomous (自治的)",
-        "automobile (汽车)"
-      ]
+      "r": "auto- (自己，自动)"
     }
   },
   {
@@ -720,8 +710,7 @@
     "r": {
       "r": "veh/vect (运送)",
       "f": [
-        "vector (矢量)",
-        "convey (传达)"
+        "vector (矢量)"
       ]
     }
   },
@@ -1128,12 +1117,7 @@
       ]
     ],
     "r": {
-      "r": "over- (过度，超过)",
-      "f": [
-        "overcome (克服)",
-        "overlook (忽略)",
-        "overwhelm (压倒)"
-      ]
+      "r": "over- (过度，超过)"
     }
   },
   {
@@ -1181,13 +1165,7 @@
         "Genet started as a rebel, but soon became part of the literary mainstream.",
         "热内起初很叛逆，但不久就回归了文学主流。"
       ]
-    ],
-    "r": {
-      "f": [
-        "media (主流媒体)",
-        "disabilities (一项将有学习障碍)"
-      ]
-    }
+    ]
   },
   {
     "w": "scholarship",
@@ -1523,11 +1501,7 @@
       ]
     ],
     "r": {
-      "r": "trac (牵引力)",
-      "f": [
-        "tracks (轨道)",
-        "tracked (追踪过)"
-      ]
+      "r": "trac (牵引力)"
     }
   },
   {
@@ -1552,9 +1526,7 @@
     "r": {
       "r": "-ance/-ence (状态，性质)",
       "f": [
-        "importance (重要性)",
-        "difference (差异)",
-        "performance (表演)"
+        "difference (差异)"
       ]
     }
   },
@@ -1803,9 +1775,7 @@
     "r": {
       "r": "gno / gnor (知道、了解)",
       "f": [
-        "ignore (忽视)",
-        "cognition (认知)",
-        "recognize (认出)"
+        "ignore (忽视)"
       ]
     }
   },
@@ -1868,11 +1838,7 @@
       ]
     ],
     "r": {
-      "r": "pretiare (对)",
-      "f": [
-        "praises (赞扬)",
-        "praised (赞扬过)"
-      ]
+      "r": "preci / prais (价值、赞美)"
     }
   },
   {
@@ -2032,12 +1998,7 @@
       ]
     ],
     "r": {
-      "r": "under- (在下，不足)",
-      "f": [
-        "understand (理解)",
-        "underestimate (低估)",
-        "underline (强调)"
-      ]
+      "r": "under- (在下，不足)"
     }
   },
   {
@@ -2221,11 +2182,7 @@
       ]
     ],
     "r": {
-      "r": "feccan (去拿)",
-      "f": [
-        "fetches (取来)",
-        "fetched (取来了)"
-      ]
+      "r": "feccan (去拿)"
     }
   },
   {
@@ -2267,7 +2224,7 @@
       ]
     ],
     "r": {
-      "r": "stab (出)",
+      "r": "stab / sta (站立、稳固)",
       "f": [
         "stable (稳定的)",
         "stability (稳定性)"
@@ -2401,13 +2358,7 @@
         "Winning the championship is a great personal triumph .",
         "赢得冠军是伟大的个人成就。"
       ]
-    ],
-    "r": {
-      "f": [
-        "triumphs (胜利)",
-        "triumphed (胜利过)"
-      ]
-    }
+    ]
   },
   {
     "w": "detection",
@@ -2618,12 +2569,7 @@
       ]
     ],
     "r": {
-      "r": "dis- (不，分开)",
-      "f": [
-        "disagree (不同意)",
-        "disconnect (断开)",
-        "disorder (混乱)"
-      ]
+      "r": "dis- (不，分开)"
     }
   },
   {
@@ -3160,12 +3106,7 @@
       ]
     ],
     "r": {
-      "r": "super- (在上，超)",
-      "f": [
-        "superman (超人)",
-        "supervise (监督)",
-        "supersonic (超音速的)"
-      ]
+      "r": "super- (在上，超)"
     }
   },
   {
@@ -3552,8 +3493,7 @@
     "r": {
       "r": "gag (俘虏)",
       "f": [
-        "engagement (参与)",
-        "engaging (迷人的)"
+        "engagement (参与)"
       ]
     }
   },
@@ -3650,13 +3590,7 @@
         "We’re mature enough to disagree on this issue but still respect each other.",
         "我们都很成熟，尽管我们对此事意见不同，但还是彼此尊重。"
       ]
-    ],
-    "r": {
-      "f": [
-        "matured (成熟了)",
-        "maturing (正在成熟)"
-      ]
-    }
+    ]
   },
   {
     "w": "contrast",
@@ -3739,11 +3673,7 @@
       ]
     ],
     "r": {
-      "r": "wege (说出)",
-      "f": [
-        "awards (奖)",
-        "awarded (已授予)"
-      ]
+      "r": "wege (说出)"
     }
   },
   {
@@ -3925,7 +3855,7 @@
       ]
     ],
     "r": {
-      "r": "in (不)"
+      "r": "noc / nox (伤害)"
     }
   },
   {
@@ -3948,10 +3878,9 @@
       ]
     ],
     "r": {
-      "r": "current (货币)",
+      "r": "cur / curs (跑、流行)",
       "f": [
-        "currency (货币)",
-        "affairs (时事)"
+        "currency (货币)"
       ]
     }
   },
@@ -4056,7 +3985,7 @@
       ]
     ],
     "r": {
-      "r": "stall (在)"
+      "r": "stall (放置、安放)"
     },
     "s": [
       [
@@ -4127,7 +4056,7 @@
       ]
     ],
     "r": {
-      "r": "in (向前走)"
+      "r": "grad / gress (步、走)"
     }
   },
   {
@@ -4275,9 +4204,7 @@
     "r": {
       "r": "sequ/secu (跟随)",
       "f": [
-        "sequence (顺序)",
-        "execute (执行)",
-        "pursue (追求)"
+        "sequence (顺序)"
       ]
     }
   },
@@ -4615,7 +4542,7 @@
       ]
     ],
     "r": {
-      "r": "in (在)"
+      "r": "jur / jus (法律、公正)"
     }
   },
   {
@@ -4642,13 +4569,7 @@
       ]
     ],
     "r": {
-      "r": "en-/em- (进入，使)",
-      "f": [
-        "enable (使能够)",
-        "encourage (鼓励)",
-        "enrich (丰富)",
-        "employ (雇用)"
-      ]
+      "r": "en-/em- (进入，使)"
     }
   },
   {
@@ -4689,9 +4610,7 @@
     "r": {
       "r": "-ance/-ence (状态，性质)",
       "f": [
-        "importance (重要性)",
-        "difference (差异)",
-        "confidence (信心)"
+        "importance (重要性)"
       ]
     }
   },
@@ -4746,11 +4665,7 @@
       ]
     ],
     "r": {
-      "r": "socius (好交际的)",
-      "f": [
-        "associates (同事)",
-        "associated (建立联系)"
-      ]
+      "r": "socius (好交际的)"
     },
     "c": [
       [
@@ -4924,13 +4839,7 @@
         "Our ship took a direct hit and sank",
         "例句：我们的船被直接击中下沉了。"
       ]
-    ],
-    "r": {
-      "f": [
-        "books (开始认真学习)",
-        "pocket (经济上受到打击)"
-      ]
-    }
+    ]
   },
   {
     "w": "swallow",
@@ -5109,10 +5018,9 @@
       ]
     ],
     "r": {
-      "r": "mittere (在)",
+      "r": "mit / miss (送、放出)",
       "f": [
-        "submission (提交)",
-        "submitted (提交了)"
+        "submission (提交)"
       ]
     }
   },
@@ -5181,7 +5089,7 @@
       ]
     ],
     "r": {
-      "r": "trans (通过)"
+      "r": "act (做、行动)"
     }
   },
   {
@@ -5328,12 +5236,7 @@
       ]
     ],
     "r": {
-      "r": "mis- (错，坏)",
-      "f": [
-        "mistake (错误)",
-        "mislead (误导)",
-        "misjudge (误判)"
-      ]
+      "r": "mis- (错，坏)"
     }
   },
   {
@@ -5357,7 +5260,6 @@
     ],
     "r": {
       "f": [
-        "detailed (详细的)",
         "detailingly (详细地)"
       ]
     }
@@ -5422,7 +5324,7 @@
       ]
     ],
     "r": {
-      "r": "don/dot (给)",
+      "r": "don / dot (给予)",
       "f": [
         "pardon (原谅)",
         "anecdote (轶事)",
@@ -5482,12 +5384,7 @@
         "The store is having a sale on furniture and household items.",
         "这家商店正在减价出售家具和家居用品。"
       ]
-    ],
-    "r": {
-      "f": [
-        "items (物品)"
-      ]
-    }
+    ]
   },
   {
     "w": "concrete",
@@ -5565,12 +5462,7 @@
       ]
     ],
     "r": {
-      "r": "-ify/-fy (使，做)",
-      "f": [
-        "simplify (简化)",
-        "identify (识别)",
-        "satisfy (满足)"
-      ]
+      "r": "-ify/-fy (使，做)"
     }
   },
   {
@@ -5838,8 +5730,6 @@
     "r": {
       "r": "-ous/-ious (充满...的，有...性质的)",
       "f": [
-        "famous (著名的)",
-        "dangerous (危险的)",
         "curious (好奇的)"
       ]
     }
@@ -5865,8 +5755,7 @@
     ],
     "r": {
       "f": [
-        "alteration (改变、修改)",
-        "altered (改变了)"
+        "alteration (改变、修改)"
       ]
     },
     "c": [
@@ -5949,8 +5838,7 @@
     "r": {
       "r": "inter (连接)",
       "f": [
-        "connection (连接)",
-        "interconnected (互联的)"
+        "connection (连接)"
       ]
     }
   },
@@ -5974,13 +5862,7 @@
       ]
     ],
     "r": {
-      "r": "en-/em- (进入，使)",
-      "f": [
-        "enable (使能够)",
-        "encourage (鼓励)",
-        "embrace (拥抱)",
-        "employ (雇用)"
-      ]
+      "r": "en-/em- (进入，使)"
     }
   },
   {
@@ -6005,13 +5887,7 @@
         "Polls indicate that education is the top issue with voters.",
         "民意调查显示，教育是选民心中的头等大事。"
       ]
-    ],
-    "r": {
-      "f": [
-        "polls (民意调查)",
-        "polling (进行民意调查)"
-      ]
-    }
+    ]
   },
   {
     "w": "consent",
@@ -6280,11 +6156,7 @@
       ]
     ],
     "r": {
-      "r": "arrester (朝向)",
-      "f": [
-        "restare (停留)",
-        "attention (引起某人的注意)"
-      ]
+      "r": "rest (停留、阻止)"
     },
     "c": [
       [
@@ -6386,13 +6258,7 @@
       ]
     ],
     "r": {
-      "r": "en-/em- (进入，使)",
-      "f": [
-        "encourage (鼓励)",
-        "enrich (丰富)",
-        "embrace (拥抱)",
-        "employ (雇用)"
-      ]
+      "r": "en-/em- (进入，使)"
     },
     "c": [
       [
@@ -6426,8 +6292,7 @@
     ],
     "r": {
       "f": [
-        "narrowness (狭窄)",
-        "narrowing (变窄)"
+        "narrowness (狭窄)"
       ]
     }
   },
@@ -6622,10 +6487,7 @@
       ]
     ],
     "r": {
-      "r": "de (从星星中出来)",
-      "f": [
-        "desirable (中文翻译)"
-      ]
+      "r": "sider (星辰、向往)"
     },
     "c": [
       [
@@ -6889,7 +6751,7 @@
       ]
     ],
     "r": {
-      "r": "rent + al (与)"
+      "r": "rent (租金) + -al (名词后缀)"
     }
   },
   {
@@ -7000,12 +6862,7 @@
       ]
     ],
     "r": {
-      "r": "in-/im- (进入，使)",
-      "f": [
-        "import (进口)",
-        "income (收入)",
-        "insert (插入)"
-      ]
+      "r": "in-/im- (进入，使)"
     }
   },
   {
@@ -7429,13 +7286,7 @@
       ]
     ],
     "r": {
-      "r": "ad- (加强，朝向)",
-      "f": [
-        "adhere (坚持)",
-        "adjacent (邻近的)",
-        "adopt (采纳)",
-        "advocate (提倡)"
-      ]
+      "r": "ad- (加强，朝向)"
     },
     "c": [
       [
@@ -7554,12 +7405,7 @@
       ]
     ],
     "r": {
-      "r": "over- (过度，超过)",
-      "f": [
-        "overcome (克服)",
-        "overlook (忽略)",
-        "overweight (超重)"
-      ]
+      "r": "over- (过度，超过)"
     }
   },
   {
@@ -7621,7 +7467,7 @@
       ]
     ],
     "r": {
-      "r": "e-liminare (出)",
+      "r": "limin (门槛、界限)",
       "f": [
         "elimination (消除)",
         "eliminative (排除性的)"
@@ -7693,8 +7539,7 @@
     "r": {
       "r": "mobil (移动)",
       "f": [
-        "immobility (不动)",
-        "assets (固定资产)"
+        "immobility (不动)"
       ]
     }
   },
@@ -8033,11 +7878,7 @@
       ]
     ],
     "r": {
-      "r": "elementum (设备)",
-      "f": [
-        "ornament (装饰)",
-        "segment (部分)"
-      ]
+      "r": "elementum (设备)"
     }
   },
   {
@@ -8097,13 +7938,7 @@
         "Employers hire skilled people on fixed-term contracts.",
         "雇主以签订固定期限的合同来雇用有技能的人。"
       ]
-    ],
-    "r": {
-      "f": [
-        "hiring (雇佣)",
-        "hired (被雇用的)"
-      ]
-    }
+    ]
   },
   {
     "w": "represent",
@@ -8149,8 +7984,7 @@
     ],
     "r": {
       "f": [
-        "overestimation (过高的估计)",
-        "overestimated (过高估计)"
+        "overestimation (过高的估计)"
       ]
     }
   },
@@ -8230,7 +8064,7 @@
       ]
     ],
     "r": {
-      "r": "assign (向)"
+      "r": "sign (标记、签署)"
     },
     "c": [
       [
@@ -8418,7 +8252,7 @@
       ]
     ],
     "r": {
-      "r": "i-lex (法律)"
+      "r": "leg (法律)"
     }
   },
   {
@@ -8588,13 +8422,7 @@
         "Forty-one people were killed in the plane crash.",
         "这次飞机失事有41人遇难。"
       ]
-    ],
-    "r": {
-      "f": [
-        "crashes (撞击)",
-        "crashed (撞击)"
-      ]
-    }
+    ]
   },
   {
     "w": "affirm",
@@ -9026,8 +8854,7 @@
     "r": {
       "r": "soci (好交际的)",
       "f": [
-        "socialization (社会化)",
-        "socialized (经过社交训练的)"
+        "socialization (社会化)"
       ]
     }
   },
@@ -9400,11 +9227,7 @@
       ]
     ],
     "r": {
-      "r": "ad (向)",
-      "f": [
-        "addresses (地址)",
-        "addressed (寻址)"
-      ]
+      "r": "dir / rect (直、引导)"
     },
     "c": [
       [
@@ -9655,8 +9478,7 @@
     "r": {
       "r": "maze (迷宫、困惑)",
       "f": [
-        "amazement (惊奇)",
-        "amazing (令人吃惊的)"
+        "amazement (惊奇)"
       ]
     },
     "c": [
@@ -9692,8 +9514,7 @@
     "r": {
       "r": "firm (稳固的)",
       "f": [
-        "affirm (肯定)",
-        "affirmations (确认)"
+        "affirm (肯定)"
       ]
     }
   },
@@ -9717,8 +9538,8 @@
       ]
     ],
     "r": {
+      "r": "lect / lig (选择、收集)",
       "f": [
-        "legere (选择或挑选)",
         "intelligence (智力)"
       ]
     }
@@ -9785,13 +9606,7 @@
       ]
     ],
     "r": {
-      "r": "ab-/abs- (相反，变坏，离去)",
-      "f": [
-        "abnormal (反常的)",
-        "abuse (滥用)",
-        "absent (缺席的)",
-        "abstract (抽象的)"
-      ]
+      "r": "ab-/abs- (相反，变坏，离去)"
     },
     "c": [
       [
@@ -10111,8 +9926,7 @@
     ],
     "r": {
       "f": [
-        "publicity (公众注意)",
-        "publicized (公开的)"
+        "publicity (公众注意)"
       ]
     }
   },
@@ -10292,10 +10106,7 @@
       ]
     ],
     "r": {
-      "r": "flex (灵活的)",
-      "f": [
-        "training (灵活性训练)"
-      ]
+      "r": "flex (灵活的)"
     }
   },
   {
@@ -10435,8 +10246,7 @@
     "r": {
       "r": "vinc / vict (征服、胜过)",
       "f": [
-        "convincement (说服)",
-        "convinces (说服)"
+        "convincement (说服)"
       ]
     },
     "c": [
@@ -10578,12 +10388,7 @@
       ]
     ],
     "r": {
-      "r": "-ism (主义，行为，状态)",
-      "f": [
-        "socialism (社会主义)",
-        "realism (现实主义)",
-        "optimism (乐观主义)"
-      ]
+      "r": "-ism (主义，行为，状态)"
     }
   },
   {
@@ -10681,9 +10486,7 @@
     "r": {
       "r": "-able/-ible (能...的，可...的)",
       "f": [
-        "readable (可读的)",
-        "visible (可见的)",
-        "comfortable (舒适的)"
+        "visible (可见的)"
       ]
     }
   },
@@ -10906,8 +10709,7 @@
     "r": {
       "r": "stall (放置、站立)",
       "f": [
-        "installer (安装)",
-        "installed (安装了)"
+        "installer (安装)"
       ]
     }
   },
@@ -11054,11 +10856,7 @@
       ]
     ],
     "r": {
-      "r": "scu (救援者)",
-      "f": [
-        "rescued (拯救了)",
-        "rescuing (正在拯救)"
-      ]
+      "r": "scu (救援者)"
     }
   },
   {
@@ -11124,11 +10922,7 @@
       ]
     ],
     "r": {
-      "r": "ex (排除)",
-      "f": [
-        "exclude (排除)",
-        "external (外部的)"
-      ]
+      "r": "ex (排除)"
     }
   },
   {
@@ -11147,13 +10941,7 @@
       ]
     ],
     "r": {
-      "r": "en-/em- (进入，使)",
-      "f": [
-        "enable (使能够)",
-        "enrich (丰富)",
-        "embrace (拥抱)",
-        "employ (雇用)"
-      ]
+      "r": "en-/em- (进入，使)"
     },
     "c": [
       [
@@ -11294,12 +11082,7 @@
       ]
     ],
     "r": {
-      "r": "-ify/-fy (使，做)",
-      "f": [
-        "simplify (简化)",
-        "classify (分类)",
-        "satisfy (满足)"
-      ]
+      "r": "-ify/-fy (使，做)"
     }
   },
   {
@@ -11746,10 +11529,7 @@
       ]
     ],
     "r": {
-      "r": "exceptionem (出去)",
-      "f": [
-        "rule (破例)"
-      ]
+      "r": "exceptionem (出去)"
     }
   },
   {
@@ -11865,13 +11645,7 @@
         "Try to estimate how many steps it will take to get to a close object.",
         "估计一下需要多少步才能到达一个近距目标。"
       ]
-    ],
-    "r": {
-      "f": [
-        "estimated (估计)",
-        "estimates (估计)"
-      ]
-    }
+    ]
   },
   {
     "w": "technique",
@@ -12155,7 +11929,7 @@
       ]
     ],
     "r": {
-      "r": "inter (在)"
+      "r": "inter- (在…之间、相互)"
     }
   },
   {
@@ -12394,11 +12168,7 @@
       ]
     ],
     "r": {
-      "r": "implimentum (填充)",
-      "f": [
-        "implements (实施)",
-        "implemented (实施了)"
-      ]
+      "r": "implimentum (填充)"
     }
   },
   {
@@ -13160,8 +12930,7 @@
     "r": {
       "r": "ante (之前)",
       "f": [
-        "anticipation (预期)",
-        "anticipated (预料到的)"
+        "anticipation (预期)"
       ]
     },
     "c": [
@@ -13257,8 +13026,7 @@
     ],
     "r": {
       "f": [
-        "annoyance (烦恼)",
-        "annoys (使人烦恼)"
+        "annoyance (烦恼)"
       ]
     },
     "c": [
@@ -13331,7 +13099,6 @@
     ],
     "r": {
       "f": [
-        "qualis (何种)",
         "qualification (资格)"
       ]
     }
@@ -13496,13 +13263,7 @@
         "There are no bargains in the clothes shops at the moment.",
         "这阵子服装店里没有什么便宜货。"
       ]
-    ],
-    "r": {
-      "f": [
-        "bargains (便宜货)",
-        "bargained (讲了价)"
-      ]
-    }
+    ]
   },
   {
     "w": "appetite",
@@ -13982,8 +13743,7 @@
     "r": {
       "r": "occasional (偶然的、临时的)",
       "f": [
-        "unoccasional (不常发生的)",
-        "showers (偶尔的阵雨)"
+        "unoccasional (不常发生的)"
       ]
     }
   },
@@ -14213,13 +13973,7 @@
         "The king delivered a televised speech to the nation on November 5.",
         "国王在11月5日向全国发表了电视讲话。"
       ]
-    ],
-    "r": {
-      "f": [
-        "delivered (交付了)",
-        "delivering (正在交付)"
-      ]
-    }
+    ]
   },
   {
     "w": "astonish",
@@ -14243,8 +13997,7 @@
     "r": {
       "r": "astonare (晴天霹雳)",
       "f": [
-        "astonishment (惊讶)",
-        "astonished (被震惊的)"
+        "astonishment (惊讶)"
       ]
     },
     "c": [
@@ -14312,10 +14065,7 @@
       ]
     ],
     "r": {
-      "r": "sum / sumpt (拿、取、消耗)",
-      "f": [
-        "goods (消费品)"
-      ]
+      "r": "sum / sumpt (拿、取、消耗)"
     }
   },
   {
@@ -14342,13 +14092,7 @@
       ]
     ],
     "r": {
-      "r": "ab-/abs- (相反，变坏，离去)",
-      "f": [
-        "abnormal (反常的)",
-        "absorb (吸收)",
-        "absent (缺席的)",
-        "abstract (抽象的)"
-      ]
+      "r": "ab-/abs- (相反，变坏，离去)"
     }
   },
   {
@@ -14369,13 +14113,7 @@
         "He was six feet tall, with broad shoulders.",
         "他身高六英尺，肩膀宽阔。"
       ]
-    ],
-    "r": {
-      "f": [
-        "broader (更宽的)",
-        "broadest (最宽的)"
-      ]
-    }
+    ]
   },
   {
     "w": "inappropriate",
@@ -14466,8 +14204,7 @@
     ],
     "r": {
       "f": [
-        "revelation (启示)",
-        "revealed (揭露了)"
+        "revelation (启示)"
       ]
     }
   },
@@ -14843,11 +14580,7 @@
       ]
     ],
     "r": {
-      "r": "valiant (英勇的)",
-      "f": [
-        "valid (有效的、正当的)",
-        "evaluate (评价)"
-      ]
+      "r": "valiant (英勇的)"
     },
     "c": [
       [
@@ -15093,7 +14826,7 @@
       ]
     ],
     "r": {
-      "r": "ex (出)"
+      "r": "spect (看)"
     }
   },
   {
@@ -15116,10 +14849,7 @@
       ]
     ],
     "r": {
-      "r": "up (向上)",
-      "f": [
-        "updated (更新)"
-      ]
+      "r": "up (向上)"
     }
   },
   {
@@ -15662,12 +15392,7 @@
         "...an exhibition of expressionist art.",
         "…一场印象主义艺术展览会。"
       ]
-    ],
-    "r": {
-      "f": [
-        "match (表演赛)"
-      ]
-    }
+    ]
   },
   {
     "w": "responsibility",
@@ -15856,13 +15581,7 @@
       ]
     ],
     "r": {
-      "r": "con-/com-/co- (共同，一起)",
-      "f": [
-        "cooperate (合作)",
-        "connect (连接)",
-        "coordinate (协调)",
-        "accompany (陪伴)"
-      ]
+      "r": "con-/com-/co- (共同，一起)"
     }
   },
   {
@@ -16085,11 +15804,7 @@
       ]
     ],
     "r": {
-      "r": "imago (像、影像)",
-      "f": [
-        "images (图像)",
-        "enhancement (图像增强)"
-      ]
+      "r": "imago (像、影像)"
     }
   },
   {
@@ -16171,12 +15886,7 @@
       ]
     ],
     "r": {
-      "r": "-ify/-fy (使，做)",
-      "f": [
-        "classify (分类)",
-        "identify (识别)",
-        "satisfy (满足)"
-      ]
+      "r": "-ify/-fy (使，做)"
     }
   },
   {
@@ -16226,10 +15936,9 @@
       ]
     ],
     "r": {
-      "r": "compli (向)",
+      "r": "ple / pli (满、完成)",
       "f": [
-        "accomplishment (成就)",
-        "accomplished (熟练的)"
+        "accomplishment (成就)"
       ]
     },
     "c": [
@@ -16456,12 +16165,7 @@
       ]
     ],
     "r": {
-      "r": "re- (再，回)",
-      "f": [
-        "return (返回)",
-        "recycle (回收)",
-        "repeat (重复)"
-      ]
+      "r": "re- (再，回)"
     }
   },
   {
@@ -16709,13 +16413,7 @@
       ]
     ],
     "r": {
-      "r": "ab-/abs- (相反，变坏，离去)",
-      "f": [
-        "abnormal (反常的)",
-        "abuse (滥用)",
-        "absorb (吸收)",
-        "absent (缺席的)"
-      ]
+      "r": "ab-/abs- (相反，变坏，离去)"
     }
   },
   {
@@ -16925,12 +16623,7 @@
       ]
     ],
     "r": {
-      "r": "over- (过度，超过)",
-      "f": [
-        "overlook (忽略)",
-        "overweight (超重)",
-        "overwhelm (压倒)"
-      ]
+      "r": "over- (过度，超过)"
     }
   },
   {
@@ -17163,11 +16856,7 @@
       ]
     ],
     "r": {
-      "r": "frons (前面)",
-      "f": [
-        "frontiers (边界)",
-        "spirit (边疆精神)"
-      ]
+      "r": "frons (前面)"
     }
   },
   {
@@ -17371,10 +17060,7 @@
       ]
     ],
     "r": {
-      "r": "figur (形状或者外形)",
-      "f": [
-        "pattern (有图案的)"
-      ]
+      "r": "figur (形状或者外形)"
     }
   },
   {
@@ -17541,12 +17227,7 @@
         "a research proposal outline",
         "研究计划梗概"
       ]
-    ],
-    "r": {
-      "f": [
-        "out (外面)"
-      ]
-    }
+    ]
   },
   {
     "w": "react",
@@ -18066,8 +17747,6 @@
     "r": {
       "r": "-ous/-ious (充满...的，有...性质的)",
       "f": [
-        "famous (著名的)",
-        "dangerous (危险的)",
         "previous (先前的)"
       ]
     }
@@ -18489,7 +18168,7 @@
       ]
     ],
     "r": {
-      "r": "under (在)"
+      "r": "under- (在…之下)"
     }
   },
   {
@@ -18530,7 +18209,6 @@
     "r": {
       "r": "cat (小猫)",
       "f": [
-        "catering (餐饮服务、酒席承办)",
         "caterer (酒席承办人)"
       ]
     }
@@ -18661,11 +18339,7 @@
       ]
     ],
     "r": {
-      "r": "garer (阁楼)",
-      "f": [
-        "garages (车库们)",
-        "garaged (被存放在车库的)"
-      ]
+      "r": "garer (阁楼)"
     }
   },
   {
@@ -18877,8 +18551,7 @@
     ],
     "r": {
       "f": [
-        "inflation (膨胀)",
-        "inflated (膨胀的)"
+        "inflation (膨胀)"
       ]
     }
   },
@@ -19173,11 +18846,7 @@
       ]
     ],
     "r": {
-      "r": "particula (小部分)",
-      "f": [
-        "physics (粒子物理学)",
-        "accelerator (粒子加速器)"
-      ]
+      "r": "particula (小部分)"
     }
   },
   {
@@ -19260,10 +18929,7 @@
       ]
     ],
     "r": {
-      "r": "wor (坏)",
-      "f": [
-        "situation (使情况变糟)"
-      ]
+      "r": "wor (坏)"
     }
   },
   {
@@ -19537,8 +19203,7 @@
       "r": "sequ/secu (跟随)",
       "f": [
         "sequence (顺序)",
-        "consequence (结果)",
-        "execute (执行)"
+        "consequence (结果)"
       ]
     }
   },
@@ -19867,8 +19532,7 @@
     "r": {
       "r": "completus (填满)",
       "f": [
-        "completion (完成)",
-        "completed (已完成)"
+        "completion (完成)"
       ]
     }
   },
@@ -20237,10 +19901,7 @@
       ]
     ],
     "r": {
-      "r": "man (持续，持久)",
-      "f": [
-        "through (至于)"
-      ]
+      "r": "man (持续，持久)"
     }
   },
   {
@@ -20688,8 +20349,7 @@
     "r": {
       "r": "preci / praise (价值、珍贵)",
       "f": [
-        "precious (珍贵的)",
-        "price (价格)"
+        "precious (珍贵的)"
       ]
     },
     "c": [
@@ -21021,11 +20681,7 @@
       ]
     ],
     "r": {
-      "r": "lugu (住宿)",
-      "f": [
-        "lodged (提交了)",
-        "lodging (正在提交)"
-      ]
+      "r": "lugu (住宿)"
     }
   },
   {
@@ -21113,12 +20769,7 @@
       ]
     ],
     "r": {
-      "r": "ex-/e- (出，外)",
-      "f": [
-        "export (出口)",
-        "exit (出口)",
-        "evade (逃避)"
-      ]
+      "r": "ex-/e- (出，外)"
     },
     "c": [
       [
@@ -21444,13 +21095,7 @@
       ]
     ],
     "r": {
-      "r": "con-/com-/co- (共同，一起)",
-      "f": [
-        "cooperate (合作)",
-        "combine (结合)",
-        "connect (连接)",
-        "coordinate (协调)"
-      ]
+      "r": "con-/com-/co- (共同，一起)"
     },
     "c": [
       [
@@ -21841,10 +21486,7 @@
       ]
     ],
     "r": {
-      "r": "sufferre (承受)",
-      "f": [
-        "from (患病)"
-      ]
+      "r": "sufferre (承受)"
     }
   },
   {
@@ -21869,8 +21511,6 @@
     "r": {
       "r": "-able/-ible (能...的，可...的)",
       "f": [
-        "readable (可读的)",
-        "comfortable (舒适的)",
         "flexible (灵活的)"
       ]
     }
@@ -21924,11 +21564,7 @@
       ]
     ],
     "r": {
-      "r": "battuere (打击)",
-      "f": [
-        "battles (战斗)",
-        "battling (正在战斗)"
-      ]
+      "r": "battuere (打击)"
     }
   },
   {
@@ -22292,8 +21928,7 @@
     "r": {
       "r": "pro (向前)",
       "f": [
-        "voke (呼唤)",
-        "provoked (引发了)"
+        "voke (呼唤)"
       ]
     }
   },
@@ -22319,12 +21954,7 @@
         "I’ll meet you in the entrance lobby.",
         "我们在入口大厅见。"
       ]
-    ],
-    "r": {
-      "f": [
-        "lobbying (游说)"
-      ]
-    }
+    ]
   },
   {
     "w": "interview",
@@ -22350,12 +21980,7 @@
       ]
     ],
     "r": {
-      "r": "inter- (在...之间)",
-      "f": [
-        "international (国际的)",
-        "internet (互联网)",
-        "interact (互动)"
-      ]
+      "r": "inter- (在...之间)"
     }
   },
   {
@@ -22403,8 +22028,7 @@
     ],
     "r": {
       "f": [
-        "exploration (探索)",
-        "exploring (探索)"
+        "exploration (探索)"
       ]
     }
   },
@@ -22450,13 +22074,7 @@
         "the urgent need to exploit the resources of the Irish Sea",
         "开发爱尔兰海资源的迫切需要"
       ]
-    ],
-    "r": {
-      "f": [
-        "exploits (利用)",
-        "exploiting (正在利用)"
-      ]
-    }
+    ]
   },
   {
     "w": "startup",
@@ -22854,7 +22472,7 @@
       ]
     ],
     "r": {
-      "r": "semble (组装工)",
+      "r": "simil / sembl (相似、聚集)",
       "f": [
         "assembler (组装工)",
         "resemble (类似)"
@@ -22932,13 +22550,7 @@
         "The poem succeeds in stirring the imagination .",
         "这首诗能够激发起想象力。"
       ]
-    ],
-    "r": {
-      "f": [
-        "stirred (搅拌过)",
-        "stirring (正在搅拌)"
-      ]
-    }
+    ]
   },
   {
     "w": "rocket",
@@ -22962,13 +22574,7 @@
         "a space rocket",
         "航天火箭"
       ]
-    ],
-    "r": {
-      "f": [
-        "rocketing (火箭式升腾)",
-        "rocketed (火箭式升腾)"
-      ]
-    }
+    ]
   },
   {
     "w": "attribute",
@@ -23300,7 +22906,6 @@
     "r": {
       "r": "justus (做出公正的)",
       "f": [
-        "facere (做)",
         "justification (证明)"
       ]
     }
@@ -23521,12 +23126,7 @@
         "an opportunity to view the film before it goes on general release",
         "在影片公映之前观影的机会"
       ]
-    ],
-    "r": {
-      "f": [
-        "viewing (公开观看)"
-      ]
-    }
+    ]
   },
   {
     "w": "financial",
@@ -23652,8 +23252,7 @@
     ],
     "r": {
       "f": [
-        "bankruptcy (破产状态)",
-        "bankrupting (使破产)"
+        "bankruptcy (破产状态)"
       ]
     }
   },
@@ -23692,7 +23291,7 @@
       ]
     ],
     "r": {
-      "r": "addicere (向)"
+      "r": "dict (说、宣称)"
     }
   },
   {
@@ -23766,10 +23365,7 @@
       ]
     ],
     "r": {
-      "r": "flect (弯曲)",
-      "f": [
-        "light (反射光线)"
-      ]
+      "r": "flect (弯曲)"
     }
   },
   {
@@ -23788,12 +23384,7 @@
       ]
     ],
     "r": {
-      "r": "under- (在下，不足)",
-      "f": [
-        "understand (理解)",
-        "underestimate (低估)",
-        "undergo (经历)"
-      ]
+      "r": "under- (在下，不足)"
     }
   },
   {
@@ -24109,8 +23700,7 @@
     "r": {
       "r": "tempt (诱惑)",
       "f": [
-        "attempt (尝试)",
-        "temptations (诱惑)"
+        "attempt (尝试)"
       ]
     }
   },
@@ -24161,7 +23751,7 @@
       ]
     ],
     "r": {
-      "r": "volvere (出)"
+      "r": "volv / volut (卷、旋转)"
     }
   },
   {
@@ -24178,12 +23768,7 @@
         "Jim treasured the gold pocket watch that his grandfather had given him.",
         "吉姆十分珍爱祖父送给他的金怀表。"
       ]
-    ],
-    "r": {
-      "f": [
-        "thesaurus (存款)"
-      ]
-    }
+    ]
   },
   {
     "w": "shock",
@@ -24938,8 +24523,7 @@
     "r": {
       "r": "vot / vow (发誓、祈愿、投票)",
       "f": [
-        "devotion (投入)",
-        "devoted (投入的)"
+        "devotion (投入)"
       ]
     },
     "c": [
@@ -25006,11 +24590,7 @@
       ]
     ],
     "r": {
-      "r": "punct (点、小数)",
-      "f": [
-        "post (任命某人为公职)",
-        "place (确定时间)"
-      ]
+      "r": "punct (点、小数)"
     },
     "c": [
       [
@@ -25046,8 +24626,7 @@
       "r": "simil/sembl (相似)",
       "f": [
         "similar (相似)",
-        "assimilate (吸收)",
-        "simulate (模拟)"
+        "assimilate (吸收)"
       ]
     }
   },
@@ -25191,11 +24770,7 @@
       ]
     ],
     "r": {
-      "r": "subs (下面)",
-      "f": [
-        "substituted (替代)",
-        "substituting (替代)"
-      ]
+      "r": "subs (下面)"
     }
   },
   {
@@ -25354,12 +24929,7 @@
         "I’m afraid there’s no guarantee of success.",
         "恐怕不能保证一定会成功。"
       ]
-    ],
-    "r": {
-      "f": [
-        "guarantees (保证)"
-      ]
-    }
+    ]
   },
   {
     "w": "discrimination",
@@ -25446,12 +25016,7 @@
       ]
     ],
     "r": {
-      "r": "mis- (错，坏)",
-      "f": [
-        "mistake (错误)",
-        "misunderstand (误解)",
-        "misjudge (误判)"
-      ]
+      "r": "mis- (错，坏)"
     }
   },
   {
@@ -25839,11 +25404,7 @@
       ]
     ],
     "r": {
-      "r": "debere (债务)",
-      "f": [
-        "debt (债务)",
-        "debit (借记)"
-      ]
+      "r": "debere (债务)"
     }
   },
   {
@@ -25879,13 +25440,7 @@
         "an archive of the writer’s unpublished work",
         "那位作家未发表作品的档案"
       ]
-    ],
-    "r": {
-      "f": [
-        "archiving (存档中)",
-        "archived (已存档)"
-      ]
-    }
+    ]
   },
   {
     "w": "incomparable",
@@ -25987,11 +25542,7 @@
       ]
     ],
     "r": {
-      "r": "iunctus (连接点)",
-      "f": [
-        "junction (连接点)",
-        "conjunction (连接词、联合)"
-      ]
+      "r": "iunctus (连接点)"
     }
   },
   {
@@ -26074,12 +25625,7 @@
         "In 1918 British women got the right to vote.",
         "1918年，英国妇女获得了选举权。"
       ]
-    ],
-    "r": {
-      "f": [
-        "plurality (多数票)"
-      ]
-    }
+    ]
   },
   {
     "w": "everlasting",
@@ -26201,13 +25747,7 @@
         "Melt the butter in a saucepan.",
         "把黄油放在深平底锅里化开。"
       ]
-    ],
-    "r": {
-      "f": [
-        "melting (融化)",
-        "melted (融化的)"
-      ]
-    }
+    ]
   },
   {
     "w": "detect",
@@ -26231,8 +25771,7 @@
     "r": {
       "r": "tect (覆盖)",
       "f": [
-        "detection (检测)",
-        "detected (检测到)"
+        "detection (检测)"
       ]
     }
   },
@@ -26301,11 +25840,7 @@
       ]
     ],
     "r": {
-      "r": "gravity (重力，引力)",
-      "f": [
-        "graves (坟墓)",
-        "graver (更严重的)"
-      ]
+      "r": "gravity (重力，引力)"
     }
   },
   {
@@ -26421,8 +25956,7 @@
     ],
     "r": {
       "f": [
-        "wisdom (智慧)",
-        "wised (变得更聪明)"
+        "wisdom (智慧)"
       ]
     }
   },
@@ -26491,8 +26025,7 @@
       "r": "-ity/-ty (性质，状态)",
       "f": [
         "ability (能力)",
-        "reality (现实)",
-        "safety (安全)"
+        "reality (现实)"
       ]
     }
   },
@@ -26609,7 +26142,6 @@
     "r": {
       "r": "cept (接收)",
       "f": [
-        "receive (接收)",
         "concept (概念)"
       ]
     }
@@ -26841,11 +26373,7 @@
       ]
     ],
     "r": {
-      "r": "have (拥有)",
-      "f": [
-        "behaved (表现过)",
-        "behaving (表现)"
-      ]
+      "r": "have (拥有)"
     }
   },
   {
@@ -27069,13 +26597,7 @@
       ]
     ],
     "r": {
-      "r": "ab-/abs- (相反，变坏，离去)",
-      "f": [
-        "abnormal (反常的)",
-        "abuse (滥用)",
-        "absorb (吸收)",
-        "abstract (抽象的)"
-      ]
+      "r": "ab-/abs- (相反，变坏，离去)"
     }
   },
   {
@@ -27141,11 +26663,7 @@
       ]
     ],
     "r": {
-      "r": "inter (拦截)",
-      "f": [
-        "intercept (拦截)",
-        "interchange (互换)"
-      ]
+      "r": "inter (拦截)"
     }
   },
   {
@@ -27172,10 +26690,7 @@
       ]
     ],
     "r": {
-      "r": "tractus (拉)",
-      "f": [
-        "traces (单数)"
-      ]
+      "r": "tractus (拉)"
     }
   },
   {
@@ -27200,8 +26715,7 @@
     "r": {
       "r": "protestari (向前、公开)",
       "f": [
-        "testari (做见证、声明)",
-        "protests (抗议活动)"
+        "testari (做见证、声明)"
       ]
     }
   },
@@ -27242,12 +26756,7 @@
         "It took twelve fire engines to tackle the blaze .",
         "出动了12辆消防车来扑救那场大火。"
       ]
-    ],
-    "r": {
-      "f": [
-        "problem (处理问题)"
-      ]
-    }
+    ]
   },
   {
     "w": "finance",
@@ -27375,7 +26884,6 @@
     "r": {
       "r": "pand (可扩展的)",
       "f": [
-        "expanded (扩展的)",
         "expansively (扩张地)"
       ]
     },
@@ -27480,12 +26988,7 @@
       ]
     ],
     "r": {
-      "r": "re- (再，回)",
-      "f": [
-        "return (返回)",
-        "review (复习)",
-        "repeat (重复)"
-      ]
+      "r": "re- (再，回)"
     }
   },
   {
@@ -27561,8 +27064,7 @@
     ],
     "r": {
       "f": [
-        "embarrassment (尴尬)",
-        "embarrasses (尴尬)"
+        "embarrassment (尴尬)"
       ]
     }
   },
@@ -27865,11 +27367,7 @@
       ]
     ],
     "r": {
-      "r": "deep (深的)",
-      "f": [
-        "deepening (深化)",
-        "deepened (变深的)"
-      ]
+      "r": "deep (深的)"
     }
   },
   {
@@ -27980,8 +27478,7 @@
     "r": {
       "r": "pact (打)",
       "f": [
-        "impactful (对应中文)",
-        "impacted (对应中文)"
+        "impactful (对应中文)"
       ]
     }
   },
