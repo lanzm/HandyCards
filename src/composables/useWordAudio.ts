@@ -13,16 +13,15 @@ export function useWordAudio() {
     let activeTempFilePath: string | null = null;
     let activeRequestTask: UniApp.RequestTask | null = null;
     let speechRequestVersion = 0;
-    let audioSlot = 0;
 
-    // 启动时静默清理历史遗留的 temp_speech_ 临时文件
+    // 启动时静默清理历史遗留的临时音频文件
     try {
         if (typeof wx !== 'undefined' && wx.getFileSystemManager && wx.env && wx.env.USER_DATA_PATH) {
             const fs = wx.getFileSystemManager();
             const files = fs.readdirSync(wx.env.USER_DATA_PATH);
             if (Array.isArray(files)) {
                 files.forEach((f: string) => {
-                    if (f.startsWith('temp_speech_')) {
+                    if (f.startsWith('temp_speech_') || f.startsWith('ej_speech_')) {
                         fs.unlink({ filePath: `${wx.env.USER_DATA_PATH}/${f}`, fail: () => {} });
                     }
                 });
@@ -93,8 +92,7 @@ export function useWordAudio() {
         if (typeof wx !== 'undefined' && wx.getFileSystemManager && wx.env && wx.env.USER_DATA_PATH) {
             const fs = wx.getFileSystemManager();
             cleanupActiveTempFile();
-            const tempFilePath = `${wx.env.USER_DATA_PATH}/ej_speech_slot_${audioSlot}.mp3`;
-            audioSlot = (audioSlot + 1) % 2;
+            const tempFilePath = `${wx.env.USER_DATA_PATH}/ej_speech_${Date.now()}_${requestVersion}.mp3`;
             activeTempFilePath = tempFilePath;
 
             fs.writeFile({
