@@ -1,4 +1,4 @@
-import { ref, onUnmounted } from 'vue';
+import { ref, shallowRef, onUnmounted } from 'vue';
 import type { Ref, ComputedRef } from 'vue';
 import type { WordItem, WordBookMeta } from '@/types/word';
 import type { Translations } from '@/utils/i18n';
@@ -17,15 +17,15 @@ export function useWordDeck(options: UseWordDeckOptions) {
     const { studyMode, knowFlag, isRevealing, i18n, onWordChange } = options;
 
     const wordBook = ref<WordBookMeta | null>(null);
-    const wordList = ref<WordItem[]>([]);
-    const historyWords = ref<WordItem[]>([]);
+    const wordList = shallowRef<WordItem[]>([]);
+    const historyWords = shallowRef<WordItem[]>([]);
     const historyIndex = ref(-1);
-    const wordObj = ref<WordItem | null>(null);
-    const preloadedNextWord = ref<WordItem | null>(null);
+    const wordObj = shallowRef<WordItem | null>(null);
+    const preloadedNextWord = shallowRef<WordItem | null>(null);
     const loading = ref(false);
 
     // Background card display states
-    const bgWordObj = ref<WordItem | null>(null);
+    const bgWordObj = shallowRef<WordItem | null>(null);
     const bgKnowFlag = ref(false);
     const bgCardTransitionClass = ref('');
     const cardTransitionClass = ref('');

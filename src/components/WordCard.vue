@@ -203,23 +203,62 @@ const wordFontSizeClass = computed(() => {
 </script>
 
 <template>
-    <!-- Skeleton loader when loading or word is missing in foreground mode -->
-    <view v-if="loading || !word" class="flex flex-col h-full w-full box-border flex-1 min-h-0 justify-between px-5">
-        <view class="flex flex-col items-center justify-center gap-3 mb-7 pt-2.5">
-            <view class="skeleton-shimmer w-[160px] h-[36px] rounded-md"></view>
-            <view class="skeleton-shimmer w-[100px] h-[18px] rounded"></view>
-            <view class="skeleton-shimmer w-[64px] h-[22px] rounded-full"></view>
+    <!-- Skeleton loader matching the actual card layout 1:1 -->
+    <view v-if="loading || !word" class="flex flex-col h-full w-full box-border flex-1 min-h-0 justify-between">
+        <!-- Header Skeleton (Left-aligned word, top-right badge, phonetic, POS pill) -->
+        <view class="px-5 mb-3 shrink-0">
+            <view class="flex flex-col gap-1">
+                <view class="flex justify-between items-start gap-2">
+                    <view class="skeleton-shimmer w-[160px] h-[38px] rounded-md mt-0.5"></view>
+                    <view class="skeleton-shimmer w-[32px] h-[18px] rounded shrink-0 mt-1.5"></view>
+                </view>
+                <view class="inline-flex items-center gap-2 mt-1">
+                    <view class="skeleton-shimmer w-[88px] h-[18px] rounded"></view>
+                    <view class="skeleton-shimmer w-[20px] h-[20px] rounded-full"></view>
+                </view>
+            </view>
+            <view class="flex flex-wrap gap-2 mt-3.5">
+                <view class="skeleton-shimmer w-[68px] h-[28px] rounded-full"></view>
+                <view class="skeleton-shimmer w-[60px] h-[28px] rounded-full"></view>
+            </view>
         </view>
 
-        <view class="card-divider shrink-0"></view>
-
-        <view class="flex-1 flex flex-col items-center justify-center gap-4 py-7">
-            <view class="skeleton-shimmer w-[72px] h-[72px] rounded-full"></view>
-            <view class="skeleton-shimmer w-[200px] h-4 rounded"></view>
-            <view class="skeleton-shimmer w-[140px] h-4 rounded"></view>
+        <!-- Divider -->
+        <view class="px-5 w-full box-border shrink-0">
+            <view class="card-divider"></view>
         </view>
 
-        <view class="w-full mt-auto pb-1">
+        <!-- Details Section Skeleton (Accordion cards matching real layout) -->
+        <view class="flex-1 w-full px-5 pt-3.5 box-border overflow-hidden flex flex-col gap-3">
+            <!-- Expanded Definitions card skeleton -->
+            <view class="detail-section p-3.5 flex flex-col gap-3">
+                <view class="flex justify-between items-center">
+                    <view class="skeleton-shimmer w-[64px] h-[16px] rounded"></view>
+                    <view class="skeleton-shimmer w-[22px] h-[22px] rounded-full"></view>
+                </view>
+                <view class="flex flex-col gap-2.5 pt-1">
+                    <view class="skeleton-shimmer w-[82%] h-[16px] rounded"></view>
+                    <view class="skeleton-shimmer w-[60%] h-[16px] rounded"></view>
+                </view>
+            </view>
+
+            <!-- Collapsed accordion header skeletons -->
+            <view class="detail-section h-[44px] px-3.5 flex justify-between items-center shrink-0">
+                <view class="skeleton-shimmer w-[64px] h-[15px] rounded"></view>
+                <view class="skeleton-shimmer w-[22px] h-[22px] rounded-full"></view>
+            </view>
+            <view class="detail-section h-[44px] px-3.5 flex justify-between items-center shrink-0">
+                <view class="skeleton-shimmer w-[64px] h-[15px] rounded"></view>
+                <view class="skeleton-shimmer w-[22px] h-[22px] rounded-full"></view>
+            </view>
+            <view class="detail-section h-[44px] px-3.5 flex justify-between items-center shrink-0">
+                <view class="skeleton-shimmer w-[64px] h-[15px] rounded"></view>
+                <view class="skeleton-shimmer w-[22px] h-[22px] rounded-full"></view>
+            </view>
+        </view>
+
+        <!-- Footer Button Skeleton -->
+        <view class="mt-4 px-5 shrink-0">
             <view class="skeleton-shimmer h-[48px] rounded-xl w-full"></view>
         </view>
     </view>
@@ -290,7 +329,7 @@ const wordFontSizeClass = computed(() => {
         >
             <view 
               class="w-full flex-1 px-5 box-border select-none pointer-events-none overflow-hidden card-details-content"
-              :class="{ 'card-details-blurred': !isRevealed }"
+              :class="{ 'card-details-hidden-bg': !isRevealed }"
             >
                 <!-- Definitions -->
                 <view class="detail-section mb-3">
@@ -772,15 +811,14 @@ const wordFontSizeClass = computed(() => {
     -ms-overflow-style: none;
 }
 
-/* Card details camera lens focus and blur transitions */
+/* Card details camera lens focus and blur transitions (lightweight: foreground only) */
 .card-details-focusing {
-    transition: filter 0.28s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.22s ease;
-    will-change: filter, opacity;
+    transition: filter 0.24s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.2s ease;
 }
 
 .card-details-blurred {
-    filter: blur(10px);
-    opacity: 0.7;
+    filter: blur(6px);
+    opacity: 0.72;
     user-select: none;
     pointer-events: none;
     -webkit-mask-image: linear-gradient(to bottom, #000000 0%, #000000 45%, rgba(0, 0, 0, 0.6) 70%, rgba(0, 0, 0, 0.2) 88%, transparent 100%);
@@ -790,6 +828,13 @@ const wordFontSizeClass = computed(() => {
 .card-details-blurred .detail-section {
     background: transparent !important;
     border-color: transparent !important;
+}
+
+/* Background card skips expensive real-time blur filter in quiz mode */
+.card-details-hidden-bg {
+    opacity: 0;
+    user-select: none;
+    pointer-events: none;
 }
 
 .detail-section {
